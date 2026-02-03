@@ -1,0 +1,9 @@
+[gd_scene load_steps=2 format=3 uid="uid://cy4di6w7h4wm1"]
+
+[ext_resource type="Script" uid="uid://3htxq4yimv2v" path="res://scripts/tile.gd" id="1_3dk36"]
+
+[node name="tile" type="Button"]
+offset_right = 8.0
+offset_bottom = 8.0
+toggle_mode = true
+script = ExtResource("1_3dk36")
