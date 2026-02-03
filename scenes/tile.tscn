@@ -5,5 +5,6 @@
 [node name="tile" type="Button"]
 offset_right = 8.0
 offset_bottom = 8.0
+theme_override_font_sizes/font_size = 40
 toggle_mode = true
 script = ExtResource("1_3dk36")
